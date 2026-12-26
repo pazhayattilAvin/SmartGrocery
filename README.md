@@ -7,13 +7,15 @@ SmartGrocery helps a household plan a shopping trip, track what is already in th
 [![React](https://img.shields.io/badge/React-19.2+-cyan)](https://react.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-336791)](https://www.postgresql.org/)
 
-## Project diagrams
+## Screenshots
 
-| Shopping routes | Kitchen routes | App architecture |
+These views use the project’s sample household and grocery records. The React interface and FastAPI server ran locally against SQLite, with a date conversion in the local seed script to handle SQLite timestamps.
+
+| Household dashboard | Grocery shop | Virtual inventory |
 | --- | --- | --- |
-| ![/shop, /orders, /budget](shopping-routes.svg) | ![/inventory, /recipes, /waste](kitchen-routes.svg) | ![React UI, FastAPI, PostgreSQL](app-architecture.svg) |
+| ![Household dashboard](dashboard.jpg) | ![Grocery shop](shop.jpg) | ![Virtual inventory](inventory.jpg) |
 
-The first two diagrams group related pages. For example, check the inventory before buying groceries, review orders after shopping and use the budget page to track spending.
+Check the inventory before buying groceries, review orders after shopping and use the budget page to track spending.
 
 ## 🌟 Features
 

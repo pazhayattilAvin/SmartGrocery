@@ -1,11 +1,19 @@
 # 🛒 AI Smart Grocery System
 
-> An intelligent, production-grade AI-enabled Smart Grocery Shopping & Inventory Management System with adaptive machine learning that learns household patterns, predicts needs, reduces waste, and optimizes spending.
+SmartGrocery helps a household plan a shopping trip, track what is already in the kitchen and review spending and food waste. The React interface connects to a FastAPI backend with PostgreSQL storage.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-19.2+-cyan)](https://react.dev/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-336791)](https://www.postgresql.org/)
+
+## Project diagrams
+
+| Shopping routes | Kitchen routes | App architecture |
+| --- | --- | --- |
+| ![/shop, /orders, /budget](shopping-routes.svg) | ![/inventory, /recipes, /waste](kitchen-routes.svg) | ![React UI, FastAPI, PostgreSQL](app-architecture.svg) |
+
+The first two diagrams group related pages. For example, check the inventory before buying groceries, review orders after shopping and use the budget page to track spending.
 
 ## 🌟 Features
 
